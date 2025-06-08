@@ -6,22 +6,22 @@ Welcome to the **Pixeld** CLI Wiki — a detailed guide for installation, config
 
 ## 📚 Table of Contents
 
-1. [Overview](https://github.com/zamkara/Pixeld/wiki/Home#overview)
-2. [Getting Started](https://github.com/zamkara/Pixeld/wiki/Home#getting-started)
-3. [Installation](https://github.com/zamkara/Pixeld/wiki/Home#installation)
-4. [API Key Generation](https://github.com/zamkara/Pixeld/wiki/Home#api-key-generation)
-5. [Configuration](https://github.com/zamkara/Pixeld/wiki/Home#configuration)
-6. [Usage](https://github.com/zamkara/Pixeld/wiki/Home#usage)
+1. [Overview](https://github.com/zamkara/Pixeld/wiki#overview)
+2. [Getting Started](https://github.com/zamkara/Pixeld/wiki#getting-started)
+3. [Installation](https://github.com/zamkara/Pixeld/wiki#installation)
+4. [API Key Generation](https://github.com/zamkara/Pixeld/wiki#api-key-generation)
+5. [Configuration](https://github.com/zamkara/Pixeld/wiki#configuration)
+6. [Usage](https://github.com/zamkara/Pixeld/wiki#usage)
 
-   * [Upload](https://github.com/zamkara/Pixeld/wiki/Home#upload)
-   * [Download](https://github.com/zamkara/Pixeld/wiki/Home#download)
-   * [Info](https://github.com/zamkara/Pixeld/wiki/Home#info)
-   * [Delete](https://github.com/zamkara/Pixeld/wiki/Home#delete)
-   * [Purge](https://github.com/zamkara/Pixeld/wiki/Home#purge)
-7. [Automation & Shell Integration](https://github.com/zamkara/Pixeld/wiki/Home#automation--shell-integration)
-8. [Troubleshooting](https://github.com/zamkara/Pixeld/wiki/Home#troubleshooting)
-9. [Contributing](https://github.com/zamkara/Pixeld/wiki/Home#contributing)
-10. [Credits & License](https://github.com/zamkara/Pixeld/wiki/Home#credits--license)
+   * [Upload](https://github.com/zamkara/Pixeld/wiki#upload)
+   * [Download](https://github.com/zamkara/Pixeld/wiki#download)
+   * [Info](https://github.com/zamkara/Pixeld/wiki#info)
+   * [Delete](https://github.com/zamkara/Pixeld/wiki#delete)
+   * [Purge](https://github.com/zamkara/Pixeld/wiki#purge)
+7. [Automation & Shell Integration](https://github.com/zamkara/Pixeld/wiki#automation--shell-integration)
+8. [Troubleshooting](https://github.com/zamkara/Pixeld/wiki#troubleshooting)
+9. [Contributing](https://github.com/zamkara/Pixeld/wiki#contributing)
+10. [Credits & License](https://github.com/zamkara/Pixeld/wiki#credits--license)
 
 ---
 
