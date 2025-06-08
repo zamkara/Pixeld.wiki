@@ -171,17 +171,3 @@ Feel free to contribute via Pull Requests or Issues on:
 [https://github.com/zamkara/Pixeld](https://github.com/zamkara/Pixeld)
 
 We're happy to receive suggestions, bug reports, or feature ideas.
-
----
-
-## Credits & License
-
-Pixeld was developed by [@zamkara](https://github.com/zamkara)
-
-Powered by:
-
-* [PixelDrain API](https://pixeldrain.com/)
-* Shell scripting
-* `curl`, `jq`
-
-Licensed under the MIT License.
