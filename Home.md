@@ -21,7 +21,7 @@ Welcome to the **Pixeld** CLI Wiki — a detailed guide for installation, config
 7. [Automation & Shell Integration](https://github.com/zamkara/Pixeld/wiki#automation--shell-integration)
 8. [Troubleshooting](https://github.com/zamkara/Pixeld/wiki#troubleshooting)
 9. [Contributing](https://github.com/zamkara/Pixeld/wiki#contributing)
-10. [Credits & License](https://github.com/zamkara/Pixeld/wiki#credits--license)
+10. [Credits](https://github.com/zamkara/Pixeld/wiki#credits)
 
 ---
 
@@ -171,3 +171,13 @@ Feel free to contribute via Pull Requests or Issues on:
 [https://github.com/zamkara/Pixeld](https://github.com/zamkara/Pixeld)
 
 We're happy to receive suggestions, bug reports, or feature ideas.
+
+## Credits
+
+Pixeld was developed by [@zamkara](https://github.com/zamkara)
+
+Powered by:
+
+* [PixelDrain API](https://pixeldrain.com/)
+* Shell scripting
+* `curl`, `jq`
